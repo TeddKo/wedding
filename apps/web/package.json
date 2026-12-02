@@ -11,12 +11,12 @@
     "typecheck": "astro check"
   },
   "dependencies": {
-    "@astrojs/svelte": "9.1.2",
+    "@astrojs/svelte": "9.1.6",
     "@wedding/shared": "workspace:*",
-    "astro": "7.4.4",
+    "astro": "7.4.12",
     "heic-to": "1.6.7",
     "sharp": "0.35.5",
-    "svelte": "5.57.3"
+    "svelte": "5.58.0"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
